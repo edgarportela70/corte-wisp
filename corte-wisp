@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Servicio suspendido</title>
+</head>
+<body style="background:#121212;color:white;text-align:center;font-family:Arial">
+<h1>⚠ SERVICIO SUSPENDIDO</h1>
+<p>Su conexión está suspendida por falta de pago.</p>
+<p>Contáctenos para reconectar.</p>
+<a href="https://wa.me/51999999999" style="color:#00ff99;font-size:20px">
+WhatsApp Soporte
+</a>
+</body>
+</html>
